@@ -1,0 +1,30 @@
+package com.bancow.cliente.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record clienteDTO(
+    @NotBlank(message = "El tipo de documento es obligatorio")
+    String tipoDocumento,
+    
+    @NotBlank(message = "El número de documento es obligatorio")
+    String numeroDocumento,
+    
+    @NotBlank(message = "El primer nombre es obligatorio")
+    String primerNombre,
+    
+    String segundoNombre,
+    
+    @NotBlank(message = "El primer apellido es obligatorio")
+    String primerApellido,
+    
+    String segundoApellido,
+    
+    @NotNull(message = "El teléfono es obligatorio")
+    Integer telefono,
+    
+    @NotBlank(message = "El correo electrónico es obligatorio")
+    @Email(message = "Debe proporcionar un formato de correo electrónico válido")
+    String correElectronico // Mantengo el nombre exacto de tu tabla
+) {}

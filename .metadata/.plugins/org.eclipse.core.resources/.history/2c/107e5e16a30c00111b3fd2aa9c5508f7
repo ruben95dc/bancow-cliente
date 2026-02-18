@@ -1,0 +1,5 @@
+package com.bancow.cliente.dto;
+
+public class ClienteResponse {
+
+}

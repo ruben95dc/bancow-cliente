@@ -1,0 +1,11 @@
+package com.bancow.cliente.service;
+
+import org.springframework.http.ResponseEntity;
+
+import com.bancow.cliente.dto.ClienteDTO;
+import com.bancow.cliente.dto.ClienteResponse;
+
+public interface IClienteService {
+	ResponseEntity<ClienteResponse> guardarCliente(ClienteDTO dto);
+	ResponseEntity<ClienteResponse> consultarCliente(String tipoDoc, String numDoc);
+}

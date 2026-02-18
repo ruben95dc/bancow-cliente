@@ -1,0 +1,5 @@
+package com.bancow.cliente.model;
+
+public class Cliente {
+
+}

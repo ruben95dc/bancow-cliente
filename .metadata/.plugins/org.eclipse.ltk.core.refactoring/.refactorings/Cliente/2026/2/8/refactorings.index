@@ -1,0 +1,5 @@
+1771397809023	Rename package 'com.bancow.Cliente'
+1771402958592	Rename type 'clienteDTO'
+1771423069553	Delete element
+1771423307616	Rename type 'ClienteRepository'
+1771423922745	Rename type 'IClienteRepository'

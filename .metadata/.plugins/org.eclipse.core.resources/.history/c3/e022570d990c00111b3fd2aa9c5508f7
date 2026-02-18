@@ -1,0 +1,7 @@
+spring.application.name=Cliente
+# Archivo de log en ruta personalizada
+logging.file.name=C:/Logs/Deve/cliente.log
+
+# Nivel de log
+logging.level.root=INFO
+logging.level.com.bancow=DEBUG
